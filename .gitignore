@@ -1,0 +1,14 @@
+# k6 generated reports
+summary.json
+test-report.html
+reports/
+
+# Local env / secrets (never commit)
+.env
+.env.*
+!.env.example
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.log
